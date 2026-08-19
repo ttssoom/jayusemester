@@ -1,0 +1,6 @@
+{
+  "name": "자유학기제 프로그램 조회",
+  "description": "반, 번호, 이름을 입력하여 1기 및 2기 자유학기제 배정 프로그램을 확인하는 조회 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
